@@ -1,0 +1,4 @@
+# Compiled assembly files
+*.lst
+*.s19
+*.sym
