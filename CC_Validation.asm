@@ -25,8 +25,8 @@ PROGRAMSTART    equ     $2000                   ; Executable code starts here
 
 ; Hardware Configuration - Complete the Constant values
 ; HEX display digits are selected by pulling the matching PTP bit LOW
-DIGIT3_PP0      equ    %00001110                ; HEX Display MSB (left most digit)  - PP0 low
-DIGIT0_PP3      equ    %00000111                ; Display LSB (right most digit)     - PP3 low
+DIGIT3_PP0      equ    %00000111                ; HEX Display MSB (left most digit)  - PP0 low
+DIGIT0_PP3      equ    %00001110                ; Display LSB (right most digit)     - PP3 low
 
 
 ; Program Constants - Do not change these values
