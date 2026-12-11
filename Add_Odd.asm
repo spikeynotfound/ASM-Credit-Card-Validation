@@ -1,6 +1,6 @@
 ; Add_Odd.asm
 ; Author(s):            Yuvraj Singh Rautela, Andrew Mugisa
-; Student Number(s):    041251390,
+; Student Number(s):    041251390, 041190496
 ; Date:                 08 Dec 2026
 ;
 ; Purpose:              Add the ODD numbered digits (1st, 3rd, 5th ...) of a
