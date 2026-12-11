@@ -3,7 +3,7 @@
 #include C:\68HCS12\registers.inc
 ;
 ; Author(s):            Yuvraj Singh Rautela, Andrew Mugisa
-; Student Number(s):    041251390,
+; Student Number(s):    041251390,  041190496
 ; Date:                 08 Dec 2026
 ;
 ; Purpose:      Credit Card Number Validation
